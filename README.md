@@ -1,20 +1,15 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+## Hi there 👋
 
-# Run and deploy your AI Studio app
+**iteration-soft/iteration-soft** is a ✨ Software development company which builds software itself and also helps other to build software and publish under its license to take payments from users ✨ 
 
-This contains everything you need to run your app locally.
+Here are some ideas to get you started:
 
-View your app in AI Studio: https://ai.studio/apps/00e21a47-7055-4991-a7d9-ea9e27f74e1b
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- 🔭 I’m currently working on adding more softwares in it
+- 🌱 I’m currently learning AI
+- 👯 I’m looking to collaborate on my New Software Ideas
+- 🤔 I’m looking for help with AI agents
+- 💬 Ask me about any features
+- 📫 How to reach me: telegram https://t.me/kortopomolo
+- 😄 Pronouns: He
+- ⚡ Fun fact: i'm not rich, and i dont even have a laptop
+- ❤️ thanks to the developers of Acode, PYdroid and Termux android app, which i use in my phone to develop softwares and write programs.

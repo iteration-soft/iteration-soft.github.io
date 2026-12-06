@@ -1,0 +1,6 @@
+{
+  "name": "Iteration Soft — Specter & Maxploit",
+  "description": "Commercial licensing and product hub for Specter web security proxy and Maxploit exploitation framework.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
